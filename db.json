@@ -1,0 +1,24 @@
+{
+  "todos": [
+    {
+      "id": 1768977814647,
+      "title": "Learn MVC Architecture",
+      "completed": false
+    },
+    {
+      "id": 1768977976835,
+      "title": "Learn MVC Architecture",
+      "completed": false
+    },
+    {
+      "id": 1768978168853,
+      "title": "Learn MVC Architecture",
+      "completed": false
+    },
+    {
+      "id": 1768978665824,
+      "title": "Todo from Postman",
+      "completed": false
+    }
+  ]
+}
